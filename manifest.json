@@ -1,0 +1,11 @@
+{
+  "name": "Your Bizarre Chess",
+  "short_name": "Bizarre Chess",
+  "description": "Шахматы Your Bizarre Chess",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#222222",
+  "orientation": "portrait"
+}
